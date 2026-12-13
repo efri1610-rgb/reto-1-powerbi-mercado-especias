@@ -1,8 +1,7 @@
 # 🌶️ Reto 1: Dashboard de Operaciones y Rentabilidad | Mercado de las Especias (Power BI)
 
-![Estado](https://shields.io)
-![Herramienta](https://shields.io)
-![Área](https://shields.io)
+**`✅ Estado: Completado`** · **`📊 Herramienta: Power BI`** · **`💡 Área: BI & Big Data`**
+
 
 
 > **Proyecto desarrollado por Eva Plana Obispo como Reto 1 del programa de especialización en BI y Big Data - Nivel 3 (Odisea Data / Fundae).**
