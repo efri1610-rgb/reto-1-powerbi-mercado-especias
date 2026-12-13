@@ -4,6 +4,7 @@
 ![Herramienta](https://shields.io)
 ![Área](https://shields.io)
 
+
 > **Proyecto desarrollado por Eva Plana Obispo como Reto 1 del programa de especialización en BI y Big Data - Nivel 3 (Odisea Data / Fundae).**
 
 ---
